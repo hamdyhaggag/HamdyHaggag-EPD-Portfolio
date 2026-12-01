@@ -5,14 +5,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description"
-    content="حمدي حجـاج – مهندس كهرباء باور وتوزيع. معرض أعمال يعرض تصميم أنظمة التوزيع، حسابات الأحمال، تصميم الإنارة (DIALux)، مقاطع الكابلات، هبوط الجهد، ودراسات ETAP للأنظمة الكهربائية." />
+    content="حمدي خالد حجاج – مهندس كهرباء جونيور (موقع وتصميم) متخصص في توزيع القوى الكهربائية. خريج كلية الهندسة BHI دفعة 2025 بتقدير B، مدرّب على أعمال التنفيذ بالموقع وتصميم توزيع الجهد المنخفض LV." />
   <meta name="keywords"
-    content="مهندس كهرباء توزيع, مهندس كهرباء جونيور مصر, تصميم توزيع الطاقة, شبكات الجهد المنخفض LV, المخطط أحادي الخط SLD, حسابات الأحمال, مقاطع الكابلات, هبوط الجهد, تصميم الإنارة, DIALux, ETAP, AutoCAD Electrical, الكود المصري, معايير IEC, مهندس MEP, حمدي حجاج" />
+    content="حمدي خالد حجاج, مهندس كهرباء جونيور, مهندس كهرباء موقع, توزيع القوى الكهربائية, توزيع الجهد المنخفض LV, لوحات IFC, Shop Drawings, As-Built, حسابات الأحمال, جداول اللوحات, المخطط أحادي الخط SLD, مقاطع الكابلات, هبوط الجهد, تيارات القصر, DIALux EVO, Relux, AutoCAD, AutoCAD Electrical, ETAP, Ecodial, MATLAB, IEC, IEC 60364, NEC, الكود المصري للكهرباء" />
   <meta name="author" content="حمدي خالد حجاج" />
-  <meta property="og:title" content="حمدي خالد حجاج | مهندس كهرباء باور وتوزيع" />
-  <meta property="og:description" content="معرض أعمال مهندس توزيع القوى الكهربائية من مصر." />
+  <meta property="og:title" content="حمدي خالد حجاج | مهندس كهرباء جونيور — موقع وتصميم" />
+  <meta property="og:description"
+    content="معرض أعمال حمدي خالد حجاج — مهندس كهرباء جونيور (موقع وتصميم) في توزيع القوى الكهربائية." />
   <meta property="og:type" content="website" />
-  <title>حمدي خالد حجاج | مهندس كهرباء باور وتوزيع</title>
+  <title>حمدي خالد حجاج | مهندس كهرباء جونيور — موقع وتصميم</title>
 
   <!-- SEO Internationalization -->
   <link rel="alternate" hreflang="en" href="index-en.html" />
@@ -32,13 +33,8 @@
   <!-- AOS -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
 
-  <!-- Swiper -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-
   <!-- Custom CSS -->
   <link rel="stylesheet" href="style.css" />
-
-
 </head>
 
 <body>
@@ -59,22 +55,19 @@
   <nav class="navbar" id="navbar">
     <div class="nav-container">
       <a class="nav-logo" href="#hero">
-        <img src="logo.png" alt="شعار حمدي حجاج" class="nav-logo-img" />
+        <img src="logo.png" alt="شعار حمدي خالد حجاج" class="nav-logo-img" />
         <span class="logo-text">حمدي <span class="accent">حجاج</span></span>
       </a>
       <ul class="nav-menu" id="nav-menu">
-        <li><a href="#about" class="nav-link">أنا مين؟</a></li>
-        <li><a href="#engineering-deliverables" class="nav-link">مخرجات هندسية</a></li>
-        <li><a href="#skills" class="nav-link">مهاراتي</a></li>
-        <li><a href="#projects" class="nav-link">مشاريعي</a></li>
-        <li><a href="#services" class="nav-link">خدماتي</a></li>
-        <li><a href="#why-me" class="nav-link">ليه أنا؟</a></li>
-        <li><a href="#journey" class="nav-link">مسيرتي</a></li>
-        <li><a href="#certifications" class="nav-link">شهاداتي</a></li>
-        <li><a href="#education" class="nav-link">دراستي</a></li>
-        <li><a href="#contact" class="nav-link nav-cta">كلمني</a></li>
-        <li><a href="index-en.html" class="nav-link lang-switch" title="English"><i class="fas fa-globe"></i>
-            English</a></li>
+        <li><a href="#about" class="nav-link">الملخص المهني</a></li>
+        <li><a href="#competencies" class="nav-link">الكفاءات</a></li>
+        <li><a href="#skills" class="nav-link">المهارات</a></li>
+        <li><a href="#training" class="nav-link">التدريب</a></li>
+        <li><a href="#education" class="nav-link">التعليم</a></li>
+        <li><a href="#additional-info" class="nav-link">بيانات إضافية</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">تواصل معي</a></li>
+        <li><a href="index-en.html" class="nav-link lang-switch" title="English" style="font-family: var(--font-en);"><i
+              class="fas fa-globe"></i> English</a></li>
       </ul>
       <button class="hamburger" id="hamburger" aria-label="Open menu">
         <span></span><span></span><span></span>
@@ -85,105 +78,116 @@
   <!-- ========== HERO ========== -->
   <section class="hero" id="hero">
     <div class="hero-full-bg">
-      <img src="profile.jpg" alt="حمدي حجاج - مهندس كهرباء باور وتوزيع" />
+      <img src="profile.jpg" alt="حمدي خالد حجاج - مهندس كهرباء جونيور موقع وتصميم" />
       <div class="hero-bg-overlay"></div>
     </div>
     <canvas id="hero-canvas"></canvas>
-    <div id="particles-js" class="particles-overlay"></div>
     <div class="hero-content">
       <div class="hero-content-left">
-        <!-- <div class="hero-badge" data-aos="fade-down" data-aos-delay="100">
+        <div class="hero-badge">
           <i class="fas fa-bolt"></i>
-          <span>مهندس كهرباء باور وتوزيع</span>
-        </div> -->
+          <span>توزيع القوى الكهربائية</span>
+        </div>
         <h1 class="hero-title">
-          <span class="hero-name">حمدي</span>
+          <span class="hero-name">حمدي خالد</span>
           <span class="hero-name accent-line">حجــاج</span>
         </h1>
-        <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="350">
-          مهندس كهرباء باور وتوزيع (Power Distribution)
+        <p class="hero-subtitle">
+          مهندس كهرباء جونيور &mdash; موقع وتصميم
         </p>
-        <p class="hero-desc" data-aos="fade-up" data-aos-delay="450">
-          بصمّم وبنفّذ أنظمة توزيع كهرباء قوية وفعالة وبأعلى معايير الجودة العالمية.
+        <p class="hero-desc">
+          خريج حديث (كلية الهندسة BHI، 2025، التقدير: B) حاصل على تدريب في توزيع القوى الكهربائية &mdash; بميل للعمل
+          بالموقع مع قاعدة تصميمية قوية في الجهد المنخفض. أسعى لفرص عمل كمهندس جونيور في الموقع أو التصميم أو المكتب
+          الفني.
         </p>
-        <div class="hero-btns" data-aos="fade-up" data-aos-delay="550">
-          <a href="#projects" class="btn btn-primary">
-            <i class="fas fa-folder-open"></i> عرض المشاريع
-          </a>
-          <a href="#" class="btn btn-secondary" id="download-cv"
-            onclick="alert('📄 السيرة الذاتية ستكون متاحة قريباً. يرجى التواصل معي عبر الإيميل أو الواتساب في الوقت الحالي!'); return false;">
-            <i class="fas fa-download"></i> تحميل السيرة الذاتية
+        <div class="hero-btns">
+          <a href="#competencies" class="btn btn-primary">
+            <i class="fas fa-bolt"></i> الكفاءات الأساسية
           </a>
           <a href="#contact" class="btn btn-outline">
             <i class="fas fa-envelope"></i> تواصل معي
           </a>
+          <a href="https://www.linkedin.com/in/hamdyhaggag74" target="_blank" rel="noopener noreferrer"
+            class="btn btn-secondary">
+            <i class="fab fa-linkedin-in"></i> LinkedIn
+          </a>
         </div>
-        <div class="hero-stats" data-aos="fade-up" data-aos-delay="650">
-          <div class="hero-stat"><span class="stat-num" data-target="10">0</span><span>+</span>
-            <p>مشاريع تقنية</p>
+        <div class="hero-stats">
+          <div class="hero-stat"><span class="stat-num">2</span>
+            <p>دبلومات<br />تدريبية</p>
           </div>
           <div class="hero-stat-divider"></div>
-          <div class="hero-stat"><span class="stat-num" data-target="7">0</span><span>+</span>
-            <p>برنامج هندسي</p>
+          <div class="hero-stat"><span class="stat-num">8</span>
+            <p>برامج<br />هندسية</p>
           </div>
           <div class="hero-stat-divider"></div>
-          <div class="hero-stat"><span class="stat-num" data-target="4">0</span><span>+</span>
-            <p>سنوات<br />تعلم</p>
+          <div class="hero-stat"><span class="stat-num">4</span>
+            <p>أكواد<br />ومعايير</p>
           </div>
         </div>
       </div>
     </div>
     <div class="hero-scroll-hint">
-      <span>قم بالتمرير للأسفل</span>
+      <span>مرر للأسفل</span>
       <div class="scroll-line"></div>
     </div>
   </section>
 
-  <!-- ========== ABOUT ========== -->
+  <!-- ========== PROFESSIONAL SUMMARY ========== -->
   <section class="section about" id="about">
     <div class="container">
       <div class="section-header" data-aos="fade-up">
-        <span class="section-tag">مين أنا؟</span>
-        <h2 class="section-title">إدينا من وقتك دقيقة</h2>
+        <span class="section-tag">الملخص المهني</span>
+        <h2 class="section-title">نبذة عني</h2>
         <div class="section-line"></div>
       </div>
       <div class="about-grid">
         <div class="about-visual" data-aos="fade-left" data-aos-delay="100">
           <div class="about-img-wrapper">
-            <img src="profile.jpg" alt="حمدي حجاج" class="about-img" />
+            <img src="profile.jpg" alt="حمدي خالد حجاج" class="about-img" />
             <div class="about-location glass-card">
               <i class="fas fa-map-marker-alt"></i>
-              <span>كفر الدوار، مصر</span>
+              <span>كفر الدوار، البحيرة، مصر</span>
             </div>
           </div>
         </div>
         <div class="about-text" data-aos="fade-right" data-aos-delay="200">
-          <h3 class="about-heading">عقلية هندسية.. بلمسة تكنولوجية</h3>
-          <p class="about-para">أنا مهندس قوى كهربائية عندي ميزة مش عند كتير غيري؛ وهي خلفيتي القوية في البرمجة وتطوير
-            البرامج. المزيج ده خلاني أتعامل مع المشاريع الهندسية بمنظور تكنولوجي متطور، وبدقة خوارزمية عالية.</p>
-          <p class="about-para">متخصص في <strong>توزيع القوى الكهربائية</strong>، وعندي خبرة عميقة في استخدام برامج
-            التصميم زي <strong>AutoCAD</strong> و <strong>DIALux EVO</strong> و <strong>ETAP</strong>. بفهم كويس جداً
-            دورة حياة المشروع من أول المالك والاستشاري لحد المقاول، وعارف إزاي أنسق شغلي مع المهندسين المعماريين
-            والمدنيين والميكانيكا من غير أي تعارض (Coordination).</p>
-          <p class="about-para">هدفي دايماً هو تقديم تصاميم هندسية آمنة، وموفرة للطاقة، ومطابقة للأكواد العالمية
-            (IEC/NEC) والكود المصري.</p>
+          <h3 class="about-heading">مهندس كهرباء موقع وتصميم جونيور</h3>
+          <p class="about-para">
+            مهندس كهرباء موقع جونيور خريج حديث (كلية الهندسة BHI، دفعة 2025، التقدير: B) حاصل على تدريب في توزيع القوى
+            الكهربائية &mdash; بميل للعمل بالموقع مع قاعدة تصميمية قوية.
+          </p>
+          <p class="about-para">
+            مدرَّب على أعمال التركيبات انطلاقاً من لوحات <strong>IFC</strong> واللوحات التنفيذية المعتمدة
+            (<strong>Shop Drawings</strong>): مسارات وحوامل الكابلات، تمديد الكابلات، تركيب اللوحات، ونقاط الإنارة
+            والقوى طبقاً لمواصفات المشروع.
+          </p>
+          <p class="about-para">
+            قاعدة تصميمية في <strong>توزيع الجهد المنخفض (LV)</strong> لخدمات المباني: حسابات الأحمال، مقاطع الكابلات،
+            جداول اللوحات، والمخططات أحادية الخط (SLD)، وفقاً لمعايير <strong>IEC</strong> و<strong>NEC</strong>
+            و<strong>الكود المصري للكهرباء</strong>. أسعى لفرص عمل كمهندس جونيور في الموقع أو التصميم أو المكتب الفني.
+          </p>
           <div class="about-tags">
-            <span class="tag">توزيع الطاقة</span>
-            <span class="tag">التصميم الكهربائي</span>
+            <span class="tag">التنفيذ بالموقع</span>
+            <span class="tag">لوحات IFC و Shop Drawings</span>
+            <span class="tag">توزيع الجهد المنخفض LV</span>
             <span class="tag">حسابات الأحمال</span>
-            <span class="tag">المخططات الأحادية</span>
-            <span class="tag">AutoCAD Electrical</span>
-            <span class="tag">ETAP</span>
-            <span class="tag">DIALux</span>
-            <span class="tag">أنظمة الحماية</span>
-            <span class="tag">التوثيق الفني</span>
+            <span class="tag">مقاطع الكابلات</span>
+            <span class="tag">جداول اللوحات</span>
+            <span class="tag">المخطط أحادي الخط (SLD)</span>
+            <span class="tag">الإنارة والتيار الخفيف ELV</span>
+            <span class="tag">حصر الكميات (BOQ)</span>
           </div>
           <div class="about-contact-row">
             <a href="mailto:hamdyhaggag74@gmail.com" class="about-contact-item">
-              <i class="fas fa-envelope"></i><span>hamdyhaggag74@gmail.com</span>
+              <i class="fas fa-envelope"></i><span dir="ltr">hamdyhaggag74@gmail.com</span>
             </a>
             <a href="tel:+201154620997" class="about-contact-item">
-              <i class="fas fa-phone"></i><span dir="ltr" style="text-align: right;">+20 115 462 0997</span>
+              <i class="fas fa-phone"></i><span dir="ltr">+20 115 462 0997</span>
+            </a>
+            <a href="https://www.linkedin.com/in/hamdyhaggag74" target="_blank" rel="noopener noreferrer"
+              class="about-contact-item">
+              <i class="fab fa-linkedin"></i><span dir="ltr">linkedin.com/in/hamdyhaggag74</span>
             </a>
           </div>
         </div>
@@ -191,503 +195,297 @@
     </div>
   </section>
 
-  <!-- ========== ENGINEERING DELIVERABLES ========== -->
-  <section class="section deliverables" id="engineering-deliverables" style="background: var(--bg2);">
+  <!-- ========== CORE COMPETENCIES ========== -->
+  <section class="section competencies" id="competencies">
     <div class="container">
       <div class="section-header" data-aos="fade-up">
-        <span class="section-badge"><i class="fas fa-file-pdf"></i> مخرجات هندسية</span>
-        <h2>مخرجاتي الهندسية</h2>
+        <span class="section-tag">الكفاءات الأساسية</span>
+        <h2 class="section-title">الموقع والتصميم</h2>
         <div class="section-line"></div>
-        <p class="section-subtitle">نماذج من تصميماتي وتقاريري الهندسية بأحدث البرامج (ETAP, DIALux, AutoCAD)</p>
+        <div class="training-note">
+          <i class="fas fa-info-circle"></i>
+          <span>كفاءات مبنية على التدريب من الدبلومات المذكورة أدناه (محتوى تدريبي تعليمي وليس خبرة توظيف).</span>
+        </div>
       </div>
-      <div class="grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 24px;">
-        <div class="card"
-          style="padding: 24px; background: var(--surface); border-radius: 16px; border: 1px solid var(--surface-border); box-shadow: var(--shadow-sm);">
-          <i class="fas fa-sitemap" style="font-size: 2rem; color: var(--amber); margin-bottom: 12px;"></i>
-          <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 8px;">المخطط أحادي الخط (SLD)</h3>
-          <p style="color: var(--text-secondary); font-size: 0.9rem;">تصميم مخططات أحادية الخط للمشروعات السكنية
-            والتجارية.</p>
+
+      <div class="competencies-grid">
+        <div class="competency-card glass-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="comp-header">
+            <div class="comp-icon orange"><i class="fas fa-hard-hat"></i></div>
+            <h3>التنفيذ بالموقع (Site Execution)</h3>
+          </div>
+          <ul class="comp-list">
+            <li><i class="fas fa-check-circle"></i> لوحات التصميم (IFC) واللوحات التنفيذية (Shop) ولوحات التنسيق
+              (Coordination)</li>
+            <li><i class="fas fa-check-circle"></i> إعداد اللوحات التنفيذية ولوحات ما بعد التنفيذ (Shop &amp; As-Built)
+              باستخدام AutoCAD</li>
+            <li><i class="fas fa-check-circle"></i> تركيب حوامل الكابلات (Cable Tray) والمواسير (Conduit) ومجاري
+              الكابلات (Trunking)</li>
+            <li><i class="fas fa-check-circle"></i> سحب الكابلات وتمديدها وإنهاؤها (Cable Pulling, Routing &amp;
+              Termination)</li>
+            <li><i class="fas fa-check-circle"></i> تركيب اللوحات الكهربائية (Panel Installation)</li>
+            <li><i class="fas fa-check-circle"></i> أنظمة التأريض والحماية من الصواعق (Earthing &amp; Lightning
+              Protection)</li>
+          </ul>
         </div>
-        <div class="card"
-          style="padding: 24px; background: var(--surface); border-radius: 16px; border: 1px solid var(--surface-border); box-shadow: var(--shadow-sm);">
-          <i class="fas fa-table" style="font-size: 2rem; color: var(--orange); margin-bottom: 12px;"></i>
-          <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 8px;">جدول الأحمال الكهربائية</h3>
-          <p style="color: var(--text-secondary); font-size: 0.9rem;">إعداد جداول الأحمال بصيغة منظمة ودقيقة مع توزيع
-            الأحمال على الأوجه.</p>
+
+        <div class="competency-card glass-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="comp-header">
+            <div class="comp-icon amber"><i class="fas fa-clipboard-check"></i></div>
+            <h3>التنسيق بالموقع والتسليم <span dir="ltr">(Site Coordination &amp; Handover)</span></h3>
+          </div>
+          <ul class="comp-list">
+            <li><i class="fas fa-check-circle"></i> دعم الإشراف بالموقع وتقارير التقدم اليومية والتنسيق مع أعمال MEP
+            </li>
+            <li><i class="fas fa-check-circle"></i> فحص المواد (Material Checks) وطلبات الاستفسار (RFIs) والاعتمادات
+              (Submittals)</li>
+            <li><i class="fas fa-check-circle"></i> دعم الفحص واختبارات الاستمرارية ومقاومة العزل (Continuity &amp;
+              Insulation Resistance)</li>
+            <li><i class="fas fa-check-circle"></i> دعم الاختبار والتشغيل التجريبي (Testing &amp; Commissioning)</li>
+            <li><i class="fas fa-check-circle"></i> مستندات التسليم والالتزام بمعايير السلامة والصحة المهنية (HSE)</li>
+          </ul>
         </div>
-        <div class="card"
-          style="padding: 24px; background: var(--surface); border-radius: 16px; border: 1px solid var(--surface-border); box-shadow: var(--shadow-sm);">
-          <i class="fas fa-file-invoice" style="font-size: 2rem; color: #2F9E8F; margin-bottom: 12px;"></i>
-          <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 8px;">مقاطع الكابلات وهبوط الجهد</h3>
-          <p style="color: var(--text-secondary); font-size: 0.9rem;">حسابات هبوط الجهد واختيار مقاطع الكابلات المناسبة
-            اقتصادياً وفنياً.</p>
+
+        <div class="competency-card glass-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="comp-header">
+            <div class="comp-icon teal"><i class="fas fa-sitemap"></i></div>
+            <h3>التصميم &mdash; التوزيع والحماية</h3>
+          </div>
+          <ul class="comp-list">
+            <li><i class="fas fa-check-circle"></i> حسابات وجداول الأحمال (Load Calculations &amp; Load Schedules)</li>
+            <li><i class="fas fa-check-circle"></i> جداول اللوحات والمخططات أحادية الخط (Panel Schedules &amp; SLD)</li>
+            <li><i class="fas fa-check-circle"></i> حساب مقاطع الكابلات وهبوط الجهد وتيارات القصر (Cable Sizing,
+              Voltage Drop &amp; Short Circuit)</li>
+            <li><i class="fas fa-check-circle"></i> اختيار القواطع الكهربائية وتنسيق الحماية (CB Selection &amp;
+              Protection Coordination)</li>
+            <li><i class="fas fa-check-circle"></i> تحديد قدرات المحولات والمولدات وUPS وATS ووحدات الربط الحلقي
+              (RMU)</li>
+          </ul>
         </div>
-        <div class="card"
-          style="padding: 24px; background: var(--surface); border-radius: 16px; border: 1px solid var(--surface-border); box-shadow: var(--shadow-sm);">
-          <i class="fas fa-lightbulb" style="font-size: 2rem; color: #F5A623; margin-bottom: 12px;"></i>
-          <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 8px;">تقرير حسابات الإنارة</h3>
-          <p style="color: var(--text-secondary); font-size: 0.9rem;">تقارير تصميم الإنارة الداخلية والخارجية باستخدام
-            برنامج DIALux EVO.</p>
-        </div>
-        <div class="card"
-          style="padding: 24px; background: var(--surface); border-radius: 16px; border: 1px solid var(--surface-border); box-shadow: var(--shadow-sm);">
-          <i class="fas fa-bolt" style="font-size: 2rem; color: #E11D48; margin-bottom: 12px;"></i>
-          <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 8px;">تقارير محاكاة ETAP</h3>
-          <p style="color: var(--text-secondary); font-size: 0.9rem;">إعداد وتصدير تقارير تدفق الأحمال ودراسات القصر عبر
-            محاكاة الشبكة على برنامج ETAP.</p>
-        </div>
-        <div class="card"
-          style="padding: 24px; background: var(--surface); border-radius: 16px; border: 1px solid var(--surface-border); box-shadow: var(--shadow-sm);">
-          <i class="fas fa-clipboard-list" style="font-size: 2rem; color: #7C3AED; margin-bottom: 12px;"></i>
-          <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 8px;">حصر الكميات (BOQ)</h3>
-          <p style="color: var(--text-secondary); font-size: 0.9rem;">إعداد جداول حصر الكميات والمقايسات بصيغة منظمة
-            تتيح مقارنة الأسعار واتخاذ القرارات الاقتصادية الصحيحة.</p>
+
+        <div class="competency-card glass-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="comp-header">
+            <div class="comp-icon indigo"><i class="fas fa-lightbulb"></i></div>
+            <h3>التصميم &mdash; الإنارة والتيار الخفيف والكميات</h3>
+          </div>
+          <ul class="comp-list">
+            <li><i class="fas fa-check-circle"></i> تصميم الإنارة وحسابات الإضاءة (Lux) مع اختيار الكشافات</li>
+            <li><i class="fas fa-check-circle"></i> تصميم أنظمة التأريض (Earthing Design)</li>
+            <li><i class="fas fa-check-circle"></i> أنظمة التيار الخفيف ELV (إنذار الحريق Fire Alarm، كاميرات المراقبة
+              CCTV، الشبكات Data)</li>
+            <li><i class="fas fa-check-circle"></i> جداول الكميات (BOQ) وحصر الكميات والمقايسات لدعم أعمال المناقصات
+              (Tendering)</li>
+          </ul>
         </div>
       </div>
     </div>
   </section>
-  <!-- ========== SKILLS ========== -->
+
+  <!-- ========== TECHNICAL SKILLS ========== -->
   <section class="section skills" id="skills">
     <div class="container">
       <div class="section-header" data-aos="fade-up">
-        <span class="section-tag">الكفاءات والخبرات الفنية</span>
-        <h2 class="section-title">مهاراتي الهندسية</h2>
+        <span class="section-tag">المهارات التقنية</span>
+        <h2 class="section-title">البرامج الهندسية والأكواد والمهارات</h2>
         <div class="section-line"></div>
       </div>
       <div class="skills-grid">
 
         <div class="skill-category-card glass-card" data-aos="fade-up" data-aos-delay="100">
           <div class="scc-header">
-            <div class="scc-icon orange"><i class="fas fa-bolt"></i></div>
-            <h3>توزيع القوى الكهربائية</h3>
+            <div class="scc-icon orange"><i class="fas fa-laptop-code"></i></div>
+            <h3>البرامج الهندسية (Software)</h3>
           </div>
-          <ul class="skill-list">
-            <li><i class="fas fa-check-circle"></i> تصميم أنظمة الإنارة (Manual &amp; Dialux)</li>
-            <li><i class="fas fa-check-circle"></i> توزيع القوى (Power System Design)</li>
-            <li><i class="fas fa-check-circle"></i> حساب مقاطع الكابلات وVoltage Drop</li>
-            <li><i class="fas fa-check-circle"></i> حسابات القصر (Short Circuit) بـ ETAP</li>
-            <li><i class="fas fa-check-circle"></i> أنظمة التيار الخفيف (CCTV, Fire, Sound)</li>
-            <li><i class="fas fa-check-circle"></i> تصميم أنظمة التأريض (Earthing)</li>
-            <li><i class="fas fa-check-circle"></i> عمل جداول اللوحات (Panel Schedules)</li>
-            <li><i class="fas fa-check-circle"></i> حصر الكميات والمقايسات (BOQ)</li>
-            <li><i class="fas fa-check-circle"></i> التنسيق الهندسي (Mechanical/Arch/Civil)</li>
+          <ul class="skill-list sw-grid" dir="ltr">
+            <li><i class="fas fa-drafting-compass"></i> AutoCAD</li>
+            <li><i class="fas fa-bolt"></i> AutoCAD Electrical</li>
+            <li><i class="fas fa-project-diagram"></i> ETAP</li>
+            <li><i class="fas fa-network-wired"></i> Ecodial</li>
+            <li><i class="fas fa-lightbulb"></i> DIALux EVO</li>
+            <li><i class="fas fa-sun"></i> Relux</li>
+            <li><i class="fas fa-square-root-alt"></i> MATLAB</li>
+            <li><i class="fas fa-file-alt"></i> Microsoft Office</li>
           </ul>
         </div>
 
         <div class="skill-category-card glass-card" data-aos="fade-up" data-aos-delay="200">
           <div class="scc-header">
-            <div class="scc-icon amber"><i class="fas fa-laptop-code"></i></div>
-            <h3>البرامج الهندسية</h3>
+            <div class="scc-icon amber"><i class="fas fa-book"></i></div>
+            <h3>الأكواد والمعايير (Standards)</h3>
           </div>
-          <ul class="skill-list sw-grid">
-            <li><i class="fas fa-desktop"></i> AutoCAD Electrical</li>
-            <li><i class="fas fa-project-diagram"></i> ETAP</li>
-            <li><i class="fas fa-lightbulb"></i> DIALux EVO</li>
-            <li><i class="fas fa-square-root-alt"></i> MATLAB</li>
-            <li><i class="fas fa-file-excel"></i> MS Office / Excel</li>
-            <li><i class="fas fa-calculator"></i> Relux</li>
+          <ul class="skill-list">
+            <li><i class="fas fa-check-circle"></i> <span>IEC</span></li>
+            <li><i class="fas fa-check-circle"></i> <span>IEC 60364</span></li>
+            <li><i class="fas fa-check-circle"></i> <span>NEC</span></li>
+            <li><i class="fas fa-check-circle"></i> <span>الكود المصري للكهرباء<span class="std-sub">خدمات المباني
+                  وإنارة الشوارع</span></span></li>
           </ul>
         </div>
 
         <div class="skill-category-card glass-card" data-aos="fade-up" data-aos-delay="300">
           <div class="scc-header">
-            <div class="scc-icon teal"><i class="fas fa-code"></i></div>
-            <h3>الذكاء الرقمي والتحليل</h3>
+            <div class="scc-icon teal"><i class="fas fa-user-check"></i></div>
+            <h3>مهارات إضافية (Additional Skills)</h3>
           </div>
           <ul class="skill-list">
-            <li><i class="fas fa-check-circle"></i> تحليل البيانات</li>
-            <li><i class="fas fa-check-circle"></i> التقارير الفنية</li>
-            <li><i class="fas fa-check-circle"></i> توثيق المشاريع</li>
-            <li><i class="fas fa-check-circle"></i> حل المشكلات</li>
-            <li><i class="fas fa-check-circle"></i> تطوير البرمجيات</li>
-            <li><i class="fas fa-check-circle"></i> إدارة قواعد البيانات</li>
-            <li><i class="fas fa-check-circle"></i> التفكير المنهجي</li>
+            <li><i class="fas fa-check-circle"></i> مهارات التواصل (Communication)</li>
+            <li><i class="fas fa-check-circle"></i> العمل الجماعي (Teamwork)</li>
+            <li><i class="fas fa-check-circle"></i> حل المشكلات (Problem-solving)</li>
+            <li><i class="fas fa-check-circle"></i> التوثيق الفني (Technical documentation)</li>
           </ul>
         </div>
 
       </div>
     </div>
   </section>
-  <!-- ========== PROJECTS ========== -->
-  <section class="section projects" id="projects">
+
+  <!-- ========== PROFESSIONAL TRAINING ========== -->
+  <section class="section training" id="training">
     <div class="container">
       <div class="section-header" data-aos="fade-up">
-        <span class="section-tag">شغلي اللي فات</span>
-        <h2 class="section-title">المشاريع</h2>
-        <div class="section-line"></div>
-        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="80">استعراض لبعض المشاريع والتصميمات الهندسية
-          اللي اشتغلت عليها.</p>
-      </div>
-
-      <!-- Electrical Projects -->
-      <div class="projects-phase active" id="phase-electrical">
-        <div class="swiper projects-swiper-electrical">
-          <div class="swiper-wrapper">
-
-            <div class="swiper-slide">
-              <div class="project-card glass-card">
-                <div class="pc-icon-wrap orange"><i class="fas fa-network-wired"></i></div>
-                <span class="pc-tag">توزيع الجهد المنخفض</span>
-                <h3 class="pc-title">تصميم شبكة توزيع LV</h3>
-                <p class="pc-desc">تصميم كامل لشبكة توزيع جهد منخفض، شاملة حسابات الأحمال، واختيار الكابلات، وأنظمة
-                  الحماية، والتأكد من هبوط الجهد حسب معايير الـ IEC.</p>
-                <div class="pc-tech"><span>ETAP</span><span>AutoCAD</span><span>IEC 60364</span></div>
-              </div>
-            </div>
-
-            <div class="swiper-slide">
-              <div class="project-card glass-card">
-                <div class="pc-icon-wrap amber"><i class="fas fa-building"></i></div>
-                <span class="pc-tag">التصميم التجاري</span>
-                <h3 class="pc-title">تصميم مبنى تجاري كهربائي</h3>
-                <p class="pc-desc">عملت كل المخططات الكهربائية والإنارة وتوزيع البرايز وجداول اللوحات لمبنى تجاري كبير
-                  مكون من أدوار متعددة.</p>
-                <div class="pc-tech"><span>AutoCAD Electrical</span><span>DIALux</span><span>Panel Schedules</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="swiper-slide">
-              <div class="project-card glass-card">
-                <div class="pc-icon-wrap green"><i class="fas fa-road"></i></div>
-                <span class="pc-tag">تصميم الإنارة</span>
-                <h3 class="pc-title">تصميم نظام إنارة الشوارع</h3>
-                <p class="pc-desc">تصميم نظام إنارة شوارع موفر للطاقة بإنارة LED، مع حسابات دقيقة للتوزيع عشان نضمن
-                  إضاءة مطابقة للمواصفات.</p>
-                <div class="pc-tech"><span>DIALux</span><span>تصميم LED</span><span>الفوتومتريكس</span></div>
-              </div>
-            </div>
-
-
-
-          </div>
-          <div class="swiper-pagination"></div>
-          <div class="swiper-button-next"></div>
-          <div class="swiper-button-prev"></div>
-        </div>
-      </div>
-
-
-    </div>
-    </div>
-  </section>
-
-  <!-- ========== CORE SERVICES ========== -->
-  <section class="section services" id="services" style="background: var(--bg);">
-    <div class="container">
-      <div class="section-header" data-aos="fade-up">
-        <span class="section-badge"><i class="fas fa-tools"></i> خدمات هندسية</span>
-        <h2>الخبرات والخدمات الهندسية</h2>
-        <div class="section-line"></div>
-        <p class="section-subtitle">تصميمات وخدمات هندسية دقيقة وفقاً للأكواد الدولية (IEC) والكود المصري</p>
-      </div>
-      <div class="services-grid">
-        <div class="why-card glass-card"
-          style="display: flex; align-items: flex-start; gap: 20px; text-align: right; padding: 28px 32px;">
-          <div class="why-icon" style="flex-shrink:0;"><i class="fas fa-lightbulb"></i></div>
-          <div>
-            <h3 style="margin-bottom: 8px;">تصميم الإنارة</h3>
-            <p>حسابات وتصميم أنظمة الإنارة الداخلية والخارجية ومطابقتها لمعايير الإضاءة المطلوبة</p>
-          </div>
-        </div>
-        <div class="why-card glass-card"
-          style="display: flex; align-items: flex-start; gap: 20px; text-align: right; padding: 28px 32px;">
-          <div class="why-icon" style="flex-shrink:0;"><i class="fas fa-plug"></i></div>
-          <div>
-            <h3 style="margin-bottom: 8px;">توزيع القوى الكهربائية</h3>
-            <p>تصميم أنظمة القوى، توزيع المآخذ، وتنسيق وحساب الأحمال الكهربائية للمشروعات</p>
-          </div>
-        </div>
-        <div class="why-card glass-card"
-          style="display: flex; align-items: flex-start; gap: 20px; text-align: right; padding: 28px 32px;">
-          <div class="why-icon" style="flex-shrink:0;"><i class="fas fa-calculator"></i></div>
-          <div>
-            <h3 style="margin-bottom: 8px;">الحسابات الكهربائية</h3>
-            <p>حسابات هبوط الجهد، واختيار مقاطع الكابلات وقواطع الدارة المناسبة لكل تطبيق</p>
-          </div>
-        </div>
-        <div class="why-card glass-card"
-          style="display: flex; align-items: flex-start; gap: 20px; text-align: right; padding: 28px 32px;">
-          <div class="why-icon" style="flex-shrink:0;"><i class="fas fa-chart-line"></i></div>
-          <div>
-            <h3 style="margin-bottom: 8px;">دراسات ETAP</h3>
-            <p>تدربت وأتقنت إجراء دراسات تدفق الأحمال (Load Flow) ودراسات القصر (Short Circuit) للأنظمة الكهربائية
-              باستخدام ETAP</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- ========== WHY HIRE ME ========== -->
-  <section class="section why-me" id="why-me">
-    <div class="container">
-      <div class="section-header" data-aos="fade-up">
-        <span class="section-tag">ليه أنا بالذات؟</span>
-        <h2 class="section-title">إيه اللي بيميزني عن غيري؟</h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="why-grid">
-        <div class="why-card glass-card">
-          <div class="why-icon"><i class="fas fa-microscope"></i></div>
-          <h3>مهندس بعقلية مختلفة</h3>
-          <p>بطبيعتي شخص تحليلي، بحب أفهم كل تفصيلة وأدور على السبب الحقيقي قبل ما أقدم الحل. عشان كده شغلي مش بيقف عند
-            تنفيذ المطلوب، لكن بيدور دايمًا على أفضل طريقة للتنفيذ من حيث الكفاءة والاعتمادية والتكلفة.</p>
-        </div>
-        <div class="why-card glass-card">
-          <div class="why-icon"><i class="fas fa-crosshairs"></i></div>
-          <h3>الدقة مش ميزة.. دي أسلوب شغل</h3>
-          <p>في أنظمة توزيع القوى الكهربائية، أي رقم بيتحسب له قيمة وأي قرار بيأثر على منظومة كاملة. عشان كده بتعامل مع
-            كل تصميم وكل حساب بمنتهى الدقة والانضباط، لأن التفاصيل الصغيرة هي اللي بتصنع النتائج الكبيرة.</p>
-        </div>
-        <div class="why-card glass-card">
-          <div class="why-icon"><i class="fas fa-microchip"></i></div>
-          <h3>هندسة مدعومة بالتكنولوجيا</h3>
-          <p>بستفيد من أحدث برامج التصميم والمحاكاة والتحليل الهندسي عشان أوصل لنتائج دقيقة قبل التنفيذ. بالنسبة لي
-            التكنولوجيا مش مجرد أدوات، لكنها وسيلة تقلل المخاطر، وتوفر الوقت، وترفع جودة المخرجات النهائية.</p>
-        </div>
-        <div class="why-card glass-card">
-          <div class="why-icon"><i class="fas fa-rocket"></i></div>
-          <h3>سرعة تعلم وقدرة على التطور</h3>
-          <p>من أكتر الحاجات اللي بفتخر بيها قدرتي على التعلم السريع والتأقلم مع التحديات الجديدة. لما بحدد هدف، ببذل كل
-            المجهود المطلوب عشان أوصل له بأفضل صورة ممكنة. عشان كده التطور بالنسبة لي مش مرحلة، لكنه أسلوب حياة.</p>
-        </div>
-        <div class="why-card glass-card">
-          <div class="why-icon"><i class="fas fa-star"></i></div>
-          <h3>بعامل كل مشروع كأنه مشروع خاص بيا</h3>
-          <p>مهتم بالتفاصيل، ملتزم بالمواعيد، وبحب أكون جزء من نجاح المشروع مش مجرد منفذ لمهمة. هدفي إن العميل أو فريق
-            العمل يكون واثق إن الشغل متراجع بعناية، ومدروس كويس، ومتعمل بأعلى مستوى من المسؤولية المهنية.</p>
-        </div>
-        <div class="why-card glass-card">
-          <div class="why-icon"><i class="fas fa-fire"></i></div>
-          <h3>الطموح هو أكبر استثمار</h3>
-          <p>يمكن ما يكونش عندي عشرات السنين من الخبرة، لكن عندي حاجة أهم: الرغبة الحقيقية في التعلم، والانضباط في
-            التنفيذ، والشغف إني أطور نفسي كل يوم. مؤمن إن المهندس المتميز مش بيتقاس بعدد السنين فقط، لكن بقدرته على
-            التعلم، وتحمل المسؤولية، وتحقيق نتائج يقدر الناس تعتمد عليها.</p>
-        </div>
-      </div>
-
-      <div class="counter-strip" data-aos="fade-up" data-aos-delay="400">
-        <div class="counter-item">
-          <span class="counter-num" data-target="10">0</span><span>+</span>
-          <p>مشاريع تقنية</p>
-        </div>
-        <div class="counter-item">
-          <span class="counter-num" data-target="7">0</span><span>+</span>
-          <p>برنامج هندسي متخصص</p>
-        </div>
-        <div class="counter-item">
-          <span class="counter-num" data-target="4">0</span><span>+</span>
-          <p>سنوات من التعلم المستمر</p>
-        </div>
-        <div class="counter-item">
-          <span class="counter-num" data-target="2">0</span>
-          <p>مجالات هندسية متقنة</p>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- ========== PROFESSIONAL SPECIALIZATION ========== -->
-  <section class="section journey" id="journey">
-    <div class="container">
-      <div class="section-header" data-aos="fade-up">
-        <span class="section-tag">مسيرتي</span>
-        <h2 class="section-title">التكامل الهندسي</h2>
-        <div class="section-line"></div>
-        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
-          هندسة قوة وتوزيع مدعومة بخلفية برمجية تحليلية قوية.. مزيج بيخلق مهندس دقيق وقادر على حل المشكلات بأدوات
-          التكنولوجيا.
-        </p>
-      </div>
-      <div class="journey-grid">
-
-        <div class="journey-card glass-card" data-aos="fade-up" data-aos-delay="100">
-          <div class="jc-phase phase-1">
-            <div class="jc-phase-icon"><i class="fas fa-code"></i></div>
-            <span class="jc-phase-label">الأساس الفكري</span>
-          </div>
-          <h3 class="jc-title">الخلفية البرمجية والتحليلية</h3>
-          <p class="jc-desc">دراسة هندسة الحاسبات وتطوير البرمجيات كونت عندي عقلية هندسية بتعشق النظام والتحليل المنطقي
-            لكل خطوة، وده أساس أي تصميم ناجح.</p>
-          <ul class="jc-gains">
-            <li><i class="fas fa-arrow-left"></i> التفكير المنطقي (Logic)</li>
-            <li><i class="fas fa-arrow-left"></i> مهارات الـ Debugging</li>
-            <li><i class="fas fa-arrow-left"></i> ثقافة التوثيق الكامل</li>
-            <li><i class="fas fa-arrow-left"></i> قرارات مبنية على أرقام</li>
-          </ul>
-        </div>
-
-        <div class="journey-arrow" data-aos="zoom-in" data-aos-delay="250">
-          <div class="ja-line"></div>
-          <div class="ja-icon"><i class="fas fa-bolt"></i></div>
-          <div class="ja-text">التكامل</div>
-        </div>
-
-        <div class="journey-card glass-card" data-aos="fade-up" data-aos-delay="400">
-          <div class="jc-phase phase-2">
-            <div class="jc-phase-icon"><i class="fas fa-bolt"></i></div>
-            <span class="jc-phase-label">التخصص الاحترافي</span>
-          </div>
-          <h3 class="jc-title">هندسة توزيع القوى الكهربائية</h3>
-          <p class="jc-desc">توجيه هذه العقلية المنطقية نحو إتقان تصميم أنظمة القوى، حسابات الأحمال، التنسيق، وحماية
-            المنشآت باستخدام أحدث الأدوات.</p>
-          <ul class="jc-gains">
-            <li><i class="fas fa-arrow-left"></i> تصميم شبكات LV/MV</li>
-            <li><i class="fas fa-arrow-left"></i> ETAP و AutoCAD Electrical</li>
-            <li><i class="fas fa-arrow-left"></i> تنسيق أنظمة الحماية</li>
-            <li><i class="fas fa-arrow-left"></i> الالتزام بأكواد الـ IEC</li>
-          </ul>
-        </div>
-
-      </div>
-
-
-    </div>
-  </section>
-
-  <!-- ========== CERTIFICATIONS ========== -->
-  <section class="section certifications" id="certifications">
-    <div class="container">
-      <div class="section-header" data-aos="fade-up">
-        <span class="section-tag">إثباتات الكفاءة</span>
-        <h2 class="section-title">شهاداتي </h2>
+        <span class="section-tag">التدريب المهني</span>
+        <h2 class="section-title">الدبلومات التدريبية</h2>
         <div class="section-line"></div>
         <p class="section-subtitle" data-aos="fade-up" data-aos-delay="80">
-          التعلم بالنسبة لي مش مجرد "ورقة"؛ دي رحلة تعب وسعي دايم عشان أكون دايمًا جاهز بأحدث التكنولوجيا وأعلى المعايير
-          العالمية في كل مشروع بلمسه.
+          محتوى تدريبي تعليمي وليس خبرة توظيف.
         </p>
       </div>
-      <div class="cert-grid">
 
-        <a href="https://www.udemy.com/course/electrical-distribution-diploma/?couponCode=KEEPLEARNING" target="_blank"
-          class="cert-card glass-card" style="border-color: rgba(255,140,66,0.4); background: rgba(255,140,66,0.04);">
-          <div class="cert-icon" style="background: linear-gradient(135deg, #FF8C42, #e07000);">
-            <i class="fas fa-bolt"></i>
+      <div class="training-grid">
+        <div class="training-card glass-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="tr-header">
+            <div class="tr-icon"><i class="fas fa-bolt"></i></div>
+            <div>
+              <h3 class="tr-title">الدبلومة العملية الكاملة في توزيع القوى الكهربائية</h3>
+              <p class="tr-provider">Udemy &mdash; المحاضر: م. رزق مجدي</p>
+            </div>
           </div>
-          <div class="cert-body">
-            <h4>دبلومة التوزيع الكهربائي العملية الكاملة</h4>
-            <p>Udemy &mdash; م. رزق مجدي</p>
-            <div class="cert-date"><i class="far fa-calendar-alt"></i> 2025 &mdash; 2026</div>
+          <div class="tr-meta">
+            <span class="tr-badge"><i class="far fa-calendar-alt"></i> 2025&ndash;2026</span>
+            <span class="tr-badge"><i class="far fa-clock"></i> 29 ساعة</span>
+            <span class="tr-badge note"><i class="fas fa-graduation-cap"></i> محتوى تدريبي، وليس توظيفاً</span>
           </div>
-        </a>
+          <p class="tr-desc">
+            مخططات الإنارة والقوى (DIALux EVO و AutoCAD)، جداول اللوحات، المخططات أحادية الخط (SLD)، تحديد قدرات
+            المحولات والمولدات و UPS و ATS، التأريض، حصر الكميات (BOQ) واللوحات التنفيذية (Shop Drawings).
+          </p>
+        </div>
 
-        <a href="https://www.udemy.com/certificate/UC-2b632aee-dc4a-4965-9c95-8f4702a5d904/" target="_blank"
-          class="cert-card glass-card">
-          <div class="cert-icon"><i class="fas fa-layer-group"></i></div>
-          <div class="cert-body">
-            <h4>احتراف هندسة البرمجيات (Flutter Clean Architecture)</h4>
-            <p>Udemy</p>
-            <div class="cert-date"><i class="far fa-calendar-alt"></i> يوليو 2025</div>
+        <div class="training-card glass-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="tr-header">
+            <div class="tr-icon yt"><i class="fas fa-plug"></i></div>
+            <div>
+              <h3 class="tr-title">دبلومة التوزيع الكهربائي</h3>
+              <p class="tr-provider">YouTube &mdash; المحاضر: م. محمد إمام</p>
+            </div>
           </div>
-        </a>
-
-        <a href="https://drive.google.com/file/d/1bL42nGqTmSb-ktpwbydux0JwNEy4KQHe/view?pli=1" target="_blank"
-          class="cert-card glass-card">
-          <div class="cert-icon"><i class="fas fa-users-cog"></i></div>
-          <div class="cert-body">
-            <h4>تمثيل فريق GDSC والقيادة التقنية</h4>
-            <p>Google Developer Student Clubs</p>
-            <div class="cert-date"><i class="far fa-calendar-alt"></i> أكتوبر 2024</div>
+          <div class="tr-meta">
+            <span class="tr-badge"><i class="far fa-calendar-alt"></i> 2026</span>
+            <span class="tr-badge"><i class="fas fa-video"></i> قرابة 18 محاضرة</span>
+            <span class="tr-badge note"><i class="fas fa-graduation-cap"></i> محتوى تدريبي، وليس توظيفاً</span>
           </div>
-        </a>
-
-        <a href="https://drive.google.com/file/d/1NLOrArZRM-N27wuVOILZuZjYDbfKuhA_/view" target="_blank"
-          class="cert-card glass-card">
-          <div class="cert-icon"><i class="fab fa-github"></i></div>
-          <div class="cert-body">
-            <h4>Git &amp; Github</h4>
-            <p>منصة المدرسة</p>
-            <div class="cert-date"><i class="far fa-calendar-alt"></i> يونيو 2023</div>
-          </div>
-        </a>
-
-        <a href="https://drive.google.com/file/d/19He-zFGwjCi3dvl6mSdwtWhFm8GiXV07/view" target="_blank"
-          class="cert-card glass-card">
-          <div class="cert-icon"><i class="fas fa-pencil-ruler"></i></div>
-          <div class="cert-body">
-            <h4>أساسيات تصميم تجربة المستخدم (UX Design)</h4>
-            <p>مهارة تك – ITIMooca</p>
-            <div class="cert-date"><i class="far fa-calendar-alt"></i> أبريل 2022</div>
-          </div>
-        </a>
-
+          <p class="tr-desc">
+            تصميم الإنارة (DIALux EVO)، مخططات القوى والتكييف (HVAC)، جداول اللوحات، المخططات أحادية الخط (SLD)، حوامل
+            الكابلات وإنارة الشوارع، التأريض والحماية من الصواعق، حسابات ETAP و Ecodial وحصر الكميات (BOQ).
+          </p>
+        </div>
       </div>
     </div>
   </section>
+
   <!-- ========== EDUCATION ========== -->
   <section class="section education" id="education">
     <div class="container">
       <div class="section-header" data-aos="fade-up">
-        <span class="section-tag">الخلفية الأكاديمية</span>
-        <h2 class="section-title">رحلتي مع العلم</h2>
+        <span class="section-tag">التعليم</span>
+        <h2 class="section-title">المؤهل الأكاديمي</h2>
         <div class="section-line"></div>
       </div>
-      <div class="timeline" data-aos="fade-up" data-aos-delay="150">
-        <div class="timeline-item">
-          <div class="timeline-dot"><i class="fas fa-graduation-cap"></i></div>
-          <div class="timeline-card glass-card">
-            <div class="tc-header">
-              <span class="tc-year">2021 – 2025</span>
-              <span class="tc-badge">درجة البكالوريوس</span>
+      <div class="edu-wrap" data-aos="fade-up" data-aos-delay="120">
+        <div class="edu-card glass-card">
+          <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="edu-body">
+            <div class="edu-badges">
+              <span class="edu-year">2025</span>
+              <span class="edu-grade">التقدير: B</span>
             </div>
-            <h3 class="tc-title">بكالوريوس هندسة الحاسبات</h3>
-            <p class="tc-spec"
-              style="color: var(--orange); font-weight: 800; font-size: 1.1rem; margin-top: -5px; margin-bottom: 5px;">
-              تخصص مهني في أنظمة التوزيع الكهربائي</p>
-            <p class="tc-inst"><i class="fas fa-university"></i> كلية الهندسة · دفعة 2025</p>
-            <p class="tc-desc">
-              دراستي في هندسة الحاسبات بنت عندي أساس قوي في التفكير التحليلي وحل المشكلات والتعامل مع الأنظمة المعقدة.
-              وبعد التخرج
-              وجهت شغفي وتركيزي المهني نحو هندسة توزيع القوى الكهربائية، وركزت على تطوير مهاراتي في تصميم الأنظمة
-              الكهربائية،
-              وحسابات الأحمال والكابلات، ودراسات ETAP، وتصميم الإنارة باستخدام DIALux.
-            </p>
-            <div class="tc-skills">
-              <span>الأنظمة الرقمية</span>
-              <span>إلكترونيات القوى</span>
-              <span>البرمجة</span>
-              <span>الأنظمة المدمجة</span>
-            </div>
-          </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-dot accent-dot"><i class="fas fa-bolt"></i></div>
-          <div class="timeline-card glass-card">
-            <div class="tc-header">
-              <span class="tc-year">2026 – الآن</span>
-              <span class="tc-badge specialization">التخصص</span>
-            </div>
-            <h3 class="tc-title">توزيع القوى الكهربائية (الجانب العملي)</h3>
-            <p class="tc-inst"><i class="fas fa-industry"></i> دبلومة التوزيع الشاملة</p>
-            <p class="tc-desc">خلّصت <strong>الدبلومة العملية الكاملة في التوزيع الكهربي</strong> على Udemy، اللي غطّت
-              تصميم الإنارة الكاملة (Dialux &amp; Relux)، تصميم نظام القوى (Power System)، حسابات الكابلات، Voltage
-              Drop، Short Circuit بـ ETAP، وأنظمة التيار الخفيف (Fire Alarm, CCTV, Data). طبّقت كل ده بشكل عملي باستخدام
-              AutoCAD والبرامج الهندسية المتخصصة.</p>
-            <div class="tc-skills">
-              <span>ETAP</span>
-              <span>AutoCAD Electrical</span>
-              <span>DIALux / Relux</span>
-              <span>Fire Alarm & CCTV</span>
-              <span>Short Circuit</span>
-              <span>BOQ</span>
-            </div>
+            <h3 class="edu-title">بكالوريوس هندسة الحاسبات</h3>
+            <p class="edu-inst"><i class="fas fa-university"></i> كلية الهندسة &mdash; BHI</p>
           </div>
         </div>
       </div>
     </div>
   </section>
+
+  <!-- ========== LANGUAGES & ADDITIONAL INFORMATION ========== -->
+  <section class="section additional-info" id="additional-info">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">اللغات والمعلومات الإضافية</span>
+        <h2 class="section-title">اللغات والبيانات الشخصية</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="additional-grid">
+        <div class="info-card glass-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="info-header">
+            <div class="info-icon"><i class="fas fa-language"></i></div>
+            <h3>اللغات</h3>
+          </div>
+          <ul class="info-list">
+            <li>
+              <span class="info-label">العربية</span>
+              اللغة الأم
+            </li>
+            <li>
+              <span class="info-label">الإنجليزية</span>
+              ممتاز في القراءة والكتابة، جيد جداً في التحدث
+            </li>
+          </ul>
+        </div>
+
+        <div class="info-card glass-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="info-header">
+            <div class="info-icon"><i class="fas fa-shield-alt"></i></div>
+            <h3>الخدمة العسكرية</h3>
+          </div>
+          <span class="info-status"><i class="fas fa-check-circle"></i> تمت تأدية الخدمة</span>
+        </div>
+
+        <div class="info-card glass-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="info-header">
+            <div class="info-icon"><i class="fas fa-briefcase"></i></div>
+            <h3>الأدوار المستهدفة والموقع</h3>
+          </div>
+          <ul class="info-list">
+            <li>
+              <span class="info-label">الأدوار المستهدفة</span>
+              مهندس كهرباء جونيور (موقع أو تصميم أو مكتب فني)
+            </li>
+            <li>
+              <span class="info-label">الموقع</span>
+              كفر الدوار، البحيرة، مصر
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ========== CONTACT ========== -->
   <section class="section contact" id="contact">
     <div class="container">
       <div class="section-header" data-aos="fade-up">
         <span class="section-tag">تواصل معي</span>
-        <h2 class="section-title">للعمل المشترك</h2>
+        <h2 class="section-title">التواصل</h2>
         <div class="section-line"></div>
       </div>
       <div class="contact-grid">
         <div class="contact-info" data-aos="fade-left" data-aos-delay="100">
-          <h3 class="ci-heading">مستني إيه؟ خلينا نشتغل سوا</h3>
-          <p class="ci-para">سواء كنت شركة استشارات، أو مقاولات، أو حتى شركة توزيع كهرباء.. أنا جاهز إني أضيف قيمة
-            حقيقية لشغلكم بدقة، واحترافية، ومنظور جديد.</p>
+          <h3 class="ci-heading">حمدي خالد حجاج</h3>
+          <p class="ci-para">
+            أسعى للحصول على فرص عمل كمهندس كهرباء جونيور (موقع أو تصميم أو مكتب فني) في مجال توزيع القوى الكهربائية.
+            يمكنكم التواصل معي عبر البريد الإلكتروني أو الهاتف أو LinkedIn.
+          </p>
           <div class="ci-items">
             <a href="mailto:hamdyhaggag74@gmail.com" class="ci-item">
               <div class="ci-icon"><i class="fas fa-envelope"></i></div>
@@ -702,14 +500,26 @@
               <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
               <div><strong>الموقع</strong><span>كفر الدوار، البحيرة، مصر</span></div>
             </div>
+            <a href="https://www.linkedin.com/in/hamdyhaggag74" target="_blank" rel="noopener noreferrer"
+              class="ci-item">
+              <div class="ci-icon"><i class="fab fa-linkedin-in"></i></div>
+              <div><strong>LinkedIn</strong><span dir="ltr"
+                  style="text-align: right;">linkedin.com/in/hamdyhaggag74</span></div>
+            </a>
+            <a href="https://hamdyhaggag.github.io/HamdyHaggag-EPD-Portfolio" target="_blank" rel="noopener noreferrer"
+              class="ci-item">
+              <div class="ci-icon"><i class="fas fa-globe"></i></div>
+              <div><strong>معرض الأعمال</strong><span dir="ltr"
+                  style="text-align: right;">hamdyhaggag.github.io/HamdyHaggag-EPD-Portfolio</span></div>
+            </a>
           </div>
           <div class="social-row">
-            <a href="https://wa.me/201154620997" class="social-btn whatsapp" id="btn-whatsapp" aria-label="WhatsApp"
-              target="_blank"><i class="fab fa-whatsapp"></i></a>
-            <a href="#" class="social-btn linkedin" id="btn-linkedin" aria-label="LinkedIn" target="_blank"><i
-                class="fab fa-linkedin-in"></i></a>
-            <a href="#" class="social-btn github" id="btn-github" aria-label="GitHub" target="_blank"><i
-                class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/hamdyhaggag74" class="social-btn linkedin" id="btn-linkedin"
+              aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+            <a href="mailto:hamdyhaggag74@gmail.com" class="social-btn email" id="btn-email"
+              aria-label="البريد الإلكتروني"><i class="fas fa-envelope"></i></a>
+            <a href="tel:+201154620997" class="social-btn phone" id="btn-phone" aria-label="الهاتف"><i
+                class="fas fa-phone"></i></a>
           </div>
         </div>
         <div class="contact-form-wrap" data-aos="fade-right" data-aos-delay="200">
@@ -722,7 +532,7 @@
 
             <div class="form-group">
               <label for="contact-name">الاسم بالكامل</label>
-              <input type="text" id="contact-name" name="name" placeholder="إسمك إيه؟" required />
+              <input type="text" id="contact-name" name="name" placeholder="اكتب اسمك" required />
             </div>
             <div class="form-group">
               <label for="contact-email">البريد الإلكتروني</label>
@@ -731,60 +541,59 @@
             </div>
             <div class="form-group">
               <label for="contact-company">الشركة / المؤسسة</label>
-              <input type="text" id="contact-company" name="company" placeholder="اسم شركتك إيه؟" />
+              <input type="text" id="contact-company" name="company" placeholder="اسم الشركة" />
             </div>
             <div class="form-group">
               <label for="contact-message">الرسالة</label>
-              <textarea id="contact-message" name="message" rows="5" placeholder="حدثني عن مشروعك أو فرصة العمل..."
+              <textarea id="contact-message" name="message" rows="5" placeholder="اكتب رسالتك هنا..."
                 required></textarea>
             </div>
 
-
-
             <button type="submit" class="btn btn-primary btn-full" id="form-submit">
-              <i class="fas fa-paper-plane"></i> إبعت الرسالة
+              <i class="fas fa-paper-plane"></i> إرسال الرسالة
             </button>
-
-
           </form>
         </div>
       </div>
     </div>
   </section>
+
   <!-- ========== FOOTER ========== -->
   <footer class="footer" id="footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
           <a class="footer-logo" href="#hero">
-            <img src="logo.png" alt="شعار حمدي حجاج" class="footer-logo-img" />
-            حمدي حجاج
+            <img src="logo.png" alt="شعار حمدي خالد حجاج" class="footer-logo-img" />
+            حمدي خالد حجاج
           </a>
-          <p>مهندس توزيع كهرباء بيجمع بين الخبرة الهندسية والتكنولوجيا الحديثة عشان يقدم حلول طاقة أذكى وأقوى.</p>
+          <p>مهندس كهرباء جونيور &mdash; موقع وتصميم | توزيع القوى الكهربائية.</p>
         </div>
         <div class="footer-links">
-          <h4>روابط سريعة</h4>
+          <h4>الأقسام</h4>
           <ul>
-            <li><a href="#about">أنا مين؟</a></li>
-            <li><a href="#skills">مهاراتي</a></li>
-            <li><a href="#projects">مشاريعي</a></li>
-            <li><a href="#journey">حكايتي</a></li>
-            <li><a href="#contact">كلمني</a></li>
+            <li><a href="#about">الملخص المهني</a></li>
+            <li><a href="#competencies">الكفاءات الأساسية</a></li>
+            <li><a href="#skills">المهارات التقنية</a></li>
+            <li><a href="#training">التدريب المهني</a></li>
+            <li><a href="#education">التعليم</a></li>
+            <li><a href="#contact">التواصل</a></li>
           </ul>
         </div>
         <div class="footer-contact">
-          <h4>اتصل بي</h4>
+          <h4>التواصل</h4>
           <p><i class="fas fa-envelope"></i> <span dir="ltr">hamdyhaggag74@gmail.com</span></p>
           <p><i class="fas fa-phone"></i> <span dir="ltr">+20 115 462 0997</span></p>
-          <p><i class="fas fa-map-marker-alt"></i> كفر الدوار، مصر</p>
+          <p><i class="fas fa-map-marker-alt"></i> كفر الدوار، البحيرة، مصر</p>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 حمدي حجاج . صُنع بدقة <i class="fas fa-bolt"></i>.</p>
+        <p>&copy; 2026 حمدي خالد حجاج.</p>
         <div class="footer-socials">
-          <a href="https://wa.me/201154620997" aria-label="WhatsApp" target="_blank"><i class="fab fa-whatsapp"></i></a>
-          <a href="#" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-          <a href="#" aria-label="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/hamdyhaggag74" aria-label="LinkedIn" target="_blank"
+            rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:hamdyhaggag74@gmail.com" aria-label="البريد الإلكتروني"><i class="fas fa-envelope"></i></a>
+          <a href="tel:+201154620997" aria-label="الهاتف"><i class="fas fa-phone"></i></a>
         </div>
       </div>
     </div>
@@ -792,21 +601,7 @@
 
   <!-- Scripts -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <!-- Project Detail Modal -->
-  <div class="project-modal" id="project-modal">
-    <div class="modal-overlay" id="modal-overlay"></div>
-    <div class="modal-content glass-card">
-      <button class="modal-close" id="modal-close"><i class="fas fa-times"></i></button>
-      <div class="modal-body" id="modal-body">
-        <!-- Content will be injected by JS -->
-      </div>
-    </div>
-  </div>
 
   <div class="form-success" id="form-success">
     <i class="fas fa-check-circle"></i>
